@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Chat Room</title>
+
+  <!-- ✅ Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="bg-gray-900 text-white min-h-screen flex flex-col justify-center items-center px-4">
+
+  <h1 class="text-3xl font-bold mb-8 text-center">Welcome To Chat Room</h1>
+
+  <form action="Chat.html"
+    class="indexForm bg-gray-800 shadow-lg rounded-lg p-6 w-full max-w-md space-y-6 transition-all duration-300">
+
+    <!-- Username -->
+    <div class="ct flex flex-col space-y-2">
+      <label for="name" class="text-sm font-semibold">Enter Your Name</label>
+      <input type="text" id="name" name="username" placeholder="e.g., madan"
+        class="px-4 py-2 rounded bg-gray-100 text-black outline-none border border-gray-300 focus:ring-2 focus:ring-indigo-400" />
+    </div>
+
+    <!-- Room selection -->
+    <div class="ct flex flex-col space-y-2">
+      <label for="room" class="text-sm font-semibold">Select Room</label>
+      <select id="room" name="room"
+        class="px-4 py-2 rounded bg-gray-100 text-black outline-none border border-gray-300 focus:ring-2 focus:ring-indigo-400">
+        <option value="">-- Choose a Room --</option>
+        <option value="javaScript">JavaScript</option>
+        <option value="phython">Python</option>
+        <option value="node">Node</option>
+        <option value="react">React</option>
+      </select>
+    </div>
+
+    <!-- Submit -->
+    <button type="submit"
+      class="w-full bg-indigo-500 hover:bg-indigo-600 text-white font-semibold py-2 px-4 rounded transition duration-200">
+      Submit
+    </button>
+  </form>
+
+</body>
+
+</html>
